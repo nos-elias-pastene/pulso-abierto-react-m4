@@ -510,6 +510,35 @@ Finalmente, la publicación del código fuente en GitHub
 permite disponer de un repositorio organizado y documentado,
 facilitando su revisión, mantenimiento y evolución futura.
 
+## Despliegue en producción
+
+La aplicación fue desplegada en Vercel mediante la integración
+con el repositorio de GitHub y la rama main.
+
+- Repositorio: https://github.com/nos-elias-pastene/pulso-abierto-react-m4
+- Aplicación publicada: https://pulso-abierto-react-m4.vercel.app/
+
+Se comprobó el funcionamiento de la consulta de precios,
+la navegación y la selección de favoritos en producción.
+
+### Corrección de rutas en producción
+
+Durante la validación del despliegue se detectó un error
+404 al acceder directamente a una página de detalle.
+
+El problema se solucionó mediante la incorporación del
+archivo vercel.json, configurando la redirección interna
+de las rutas hacia index.html para permitir que React
+Router DOM gestione la navegación de la aplicación.
+
+Después de actualizar el repositorio y realizar un nuevo
+despliegue, se comprobó correctamente el acceso directo
+a la página de detalle de Bitcoin.
+
+Las evidencias del despliegue, la detección del problema
+y su posterior solución se encuentran en la carpeta evidencias.
+
+
 ## Autor
 
 José Pastene.
