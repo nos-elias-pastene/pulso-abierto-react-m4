@@ -552,3 +552,14 @@ Institución: IPP.
 Actividad Práctica Integradora - Módulo 4.
 
 Proyecto final: Pulso Abierto.
+
+## Verificación final
+
+- Pruebas automatizadas: 33 de 33 aprobadas.
+- Análisis estático con ESLint: sin errores ni advertencias.
+- Build de producción: generado correctamente.
+- Preview local: comprobado correctamente.
+- Repositorio GitHub: publicado y actualizado.
+- Despliegue en Vercel: realizado correctamente.
+- Acceso directo a rutas de detalle: comprobado correctamente.
+- Fecha de verificación: 08 de diciembre de 2026.
